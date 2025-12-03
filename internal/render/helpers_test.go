@@ -3,7 +3,7 @@ package render
 import (
 	"testing"
 
-	"github.com/cweill/gotests/internal/models"
+	"github.com/bichsonnhat/gotests/internal/models"
 )
 
 // Test typeArguments function with various scenarios

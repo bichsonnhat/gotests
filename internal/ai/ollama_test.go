@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/cweill/gotests/internal/models"
+	"github.com/bichsonnhat/gotests/internal/models"
 )
 
 func TestNewOllamaProvider(t *testing.T) {

@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/cweill/gotests/internal/models"
+	"github.com/bichsonnhat/gotests/internal/models"
 )
 
 func TestNew(t *testing.T) {

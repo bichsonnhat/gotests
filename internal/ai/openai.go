@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/cweill/gotests/internal/models"
+	"github.com/bichsonnhat/gotests/internal/models"
 )
 
 // OpenAIProvider implements the Provider interface for OpenAI-compatible APIs.
@@ -311,4 +311,3 @@ func (o *OpenAIProvider) callAPI(ctx context.Context, prompt string) ([]TestCase
 
 	return cases, nil
 }
-

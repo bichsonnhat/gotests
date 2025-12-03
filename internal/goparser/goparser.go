@@ -12,7 +12,7 @@ import (
 	"io/ioutil"
 	"strings"
 
-	"github.com/cweill/gotests/internal/models"
+	"github.com/bichsonnhat/gotests/internal/models"
 )
 
 // ErrEmptyFile is returned when attempting to parse an empty Go source file.
@@ -317,7 +317,7 @@ func parseReceiver(fl *ast.FieldList, ul map[string]types.Type, el map[*types.St
 	}
 	r.Fields = append(r.Fields, parseFieldList(st.(*ast.StructType).Fields, ul)...)
 	for i, f := range r.Fields {
-		// https://github.com/cweill/gotests/issues/69
+		// https://github.com/bichsonnhat/gotests/issues/69
 		if i >= s.NumFields() {
 			break
 		}

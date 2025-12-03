@@ -9,7 +9,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/cweill/gotests/internal/models"
+	"github.com/bichsonnhat/gotests/internal/models"
 )
 
 // GeminiProvider implements the Provider interface for Google Gemini API.

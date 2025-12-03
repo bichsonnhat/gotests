@@ -10,9 +10,9 @@ import (
 	"os"
 	"time"
 
-	"github.com/cweill/gotests/internal/ai"
-	"github.com/cweill/gotests/internal/models"
-	"github.com/cweill/gotests/internal/render"
+	"github.com/bichsonnhat/gotests/internal/ai"
+	"github.com/bichsonnhat/gotests/internal/models"
+	"github.com/bichsonnhat/gotests/internal/render"
 	"golang.org/x/tools/imports"
 )
 

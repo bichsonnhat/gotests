@@ -9,7 +9,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/cweill/gotests/internal/models"
+	"github.com/bichsonnhat/gotests/internal/models"
 )
 
 // ClaudeProvider implements the Provider interface for Anthropic Claude API.

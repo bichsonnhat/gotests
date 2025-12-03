@@ -6,16 +6,16 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/cweill/gotests/internal/models"
+	"github.com/bichsonnhat/gotests/internal/models"
 )
 
 func TestParser_Parse(t *testing.T) {
 	tests := []struct {
-		name       string
-		setupFn    func(t *testing.T) (string, []models.Path)
-		wantErr    bool
-		wantFuncs  int
-		wantPkg    string
+		name      string
+		setupFn   func(t *testing.T) (string, []models.Path)
+		wantErr   bool
+		wantFuncs int
+		wantPkg   string
 	}{
 		{
 			name: "simple function",

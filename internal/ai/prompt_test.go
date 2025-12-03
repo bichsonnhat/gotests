@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/cweill/gotests/internal/models"
+	"github.com/bichsonnhat/gotests/internal/models"
 )
 
 func Test_buildPrompt(t *testing.T) {

@@ -1,4 +1,4 @@
-module github.com/cweill/gotests
+module github.com/bichsonnhat/gotests
 
 require golang.org/x/tools v0.38.0
 

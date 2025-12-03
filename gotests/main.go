@@ -48,7 +48,7 @@ import (
 	"os"
 	"runtime/debug"
 
-	"github.com/cweill/gotests/gotests/process"
+	"github.com/bichsonnhat/gotests/gotests/process"
 )
 
 var (

@@ -9,8 +9,8 @@ import (
 	"path"
 	"text/template"
 
-	"github.com/cweill/gotests/internal/models"
-	"github.com/cweill/gotests/templates"
+	"github.com/bichsonnhat/gotests/internal/models"
+	"github.com/bichsonnhat/gotests/templates"
 )
 
 //go:embed templates/*

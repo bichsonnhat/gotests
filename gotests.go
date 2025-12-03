@@ -10,10 +10,10 @@ import (
 	"sort"
 	"sync"
 
-	"github.com/cweill/gotests/internal/goparser"
-	"github.com/cweill/gotests/internal/input"
-	"github.com/cweill/gotests/internal/models"
-	"github.com/cweill/gotests/internal/output"
+	"github.com/bichsonnhat/gotests/internal/goparser"
+	"github.com/bichsonnhat/gotests/internal/input"
+	"github.com/bichsonnhat/gotests/internal/models"
+	"github.com/bichsonnhat/gotests/internal/output"
 )
 
 // Options provides custom filters and parameters for generating tests.

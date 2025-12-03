@@ -11,9 +11,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/cweill/gotests/internal/goparser"
-	"github.com/cweill/gotests/internal/models"
-	"github.com/cweill/gotests/internal/render"
+	"github.com/bichsonnhat/gotests/internal/goparser"
+	"github.com/bichsonnhat/gotests/internal/models"
+	"github.com/bichsonnhat/gotests/internal/render"
 	"golang.org/x/tools/imports"
 )
 
